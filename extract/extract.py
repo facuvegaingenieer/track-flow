@@ -1,12 +1,11 @@
 from contracts.extractor import extractor
 import requests
 import os
-from dotenv import load_dotenv
 import base64
 import pandas as pd
 import json
 
-load_dotenv()
+
 
 
 class extraccion_Api(extractor):

@@ -1,9 +1,8 @@
 from contracts.loader import loader
 import boto3
-from dotenv import load_dotenv
 import os
 
-load_dotenv()
+
 
 
 class LoaderS3(loader):

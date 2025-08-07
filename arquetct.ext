@@ -1,9 +1,0 @@
-[JSON anidado del request]
-   ↓
-[pd.json_normalize()] → [df plano]
-   ↓
-[limpieza y filtrado]
-   ↓
-[DTO] (si hace falta)
-   ↓
-[Parquet] → [S3] → [Redshift / MLFlow]
